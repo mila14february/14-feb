@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: linear-gradient(135deg, #fff5f5 0%, #ffe0e0 100%);
+    color: #4a4a4a;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+h1 {
+    font-size: 48px;
+    font-weight: 300;
+    color: #b33b3b;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: 400;
+}
+
+h2 span {
+    font-weight: 700;
+    color: #b33b3b;
+}
+
+.heart {
+    font-size: 48px;
+    margin-top: 20px;
+    color: #b33b3b;
+}
+
+.pulse {
+    animation: pulse 1.5s ease infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(180, 60, 60, 0.1);
+    cursor: pointer;
+    position: relative;
+    min-height: 280px;
+    transition: all 0.4s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(180, 60, 60, 0.2);
+}
+
+.card-front {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.number {
+    font-size: 48px;
+    font-weight: 700;
+    color: rgba(179, 59, 59, 0.2);
+    line-height: 1;
+}
+
+.reason {
+    font-size: 18px;
+    font-weight: 500;
+    color: #4a4a4a;
+}
+
+.hint {
+    font-size: 14px;
+    color: #b33b3b;
+    opacity: 0.7;
+}
+
+.card-back {
+    display: none;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 20px;
+}
+
+.card-back img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+.card-back.active {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.final-message {
+    font-size: 24px;
+    color: #b33b3b;
+    font-weight: 500;
+    animation: fadeIn 2s;
+}
+
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1s ease forwards;
+}
+
+.delay {
+    animation-delay: 0.5s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
